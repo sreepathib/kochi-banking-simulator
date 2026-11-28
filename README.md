@@ -1,6 +1,29 @@
-# Banking Tycoon
+# Kochi Banking Simulator
 
-Run a bank in Kochi for a 360-day year. Start with ₹1,00,000 in founding capital, ₹50,000 in customer deposits and three borrowers at the loan desk. Keep enough cash to meet withdrawals while earning interest on your loan portfolio. Finish the year with ₹2,00,000 in equity to reach the stretch goal.
+A banking simulation set in Kochi where lending, deposits, staffing, and investments affect a 360-day balance sheet.
+
+## Features
+
+- Model rate, credit, and liquidity decisions.
+- Track equity and year-end rankings.
+- Run the checked-in game and cloud tests.
+
+## Technology
+
+React, Vite, TypeScript, Supabase.
+
+## Setup and usage
+
+Install Node.js and run the following commands from the repository root. Open the local URL printed by Vite.
+
+```sh
+npm ci
+npm run dev
+```
+
+Start a new bank and play through the daily lending and deposit decisions. The original setup and Supabase schema are included below.
+
+## Banking game reference
 
 ## Start on Windows
 
@@ -65,3 +88,7 @@ The production build is in `dist`. The preview command prints its local URL. The
 | Opening deposits, borrower terms, deposit growth and festival dates | [model.ts](src/game/model.ts) |
 
 Capital changes apply to new runs. All annual interest rates use the 360-day calendar. The ledger distinguishes principal, income and expenses, and the opening chart plots actual founding capital and deposit transactions until daily closing balances are available.
+
+## Preview
+
+[Open the demo](https://bank-tycoon-ashen.vercel.app)
